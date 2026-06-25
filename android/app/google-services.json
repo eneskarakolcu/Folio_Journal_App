@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161990121400",
+    "project_id": "folio-bbbab",
+    "storage_bucket": "folio-bbbab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161990121400:android:9e02dd6718f98a790de14d",
+        "android_client_info": {
+          "package_name": "com.example.my_journal_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLeCUZtmnYHNHxvNiBH9pEXTWU3cFNZ-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
