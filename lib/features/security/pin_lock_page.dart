@@ -21,7 +21,6 @@ class _PinLockPageState extends ConsumerState<PinLockPage> {
   final int _pinLength = 4;
 
   bool _hasError = false;
-  final String _firstPin = '';
   
   // Mod kontrolü: widget parametresinden başlar, gerekirse değişir
   late bool _isSettingPin;
@@ -225,13 +224,8 @@ class _PinLockPageState extends ConsumerState<PinLockPage> {
       title = 'Çok Fazla Deneme';
       subtitle = '$_lockoutSeconds saniye bekleyin...';
     } else if (_isSettingPin) {
-      if (_firstPin.isEmpty) {
-        title = 'Yeni PIN Belirleyin';
-        subtitle = 'Lütfen 4 haneli PIN kodunuzu girin';
-      } else {
-        title = 'PIN Numarasını Onaylayın';
-        subtitle = 'Aynı PIN kodunu tekrar girin';
-      }
+      title = 'Yeni PIN Belirleyin';
+      subtitle = 'Lütfen 4 haneli PIN kodunuzu girin';
     } else {
       title = 'Günlüğünüze Giriş Yapın';
       subtitle = 'Lütfen 4 haneli PIN kodunuzu girin';

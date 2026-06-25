@@ -8,6 +8,7 @@ import '../../../tasks/presentation/pages/tasks_tab.dart';
 import '../../../journal/presentation/pages/analytics_tab.dart';
 import '../../../ai_assistant/presentation/pages/assistant_tab.dart';
 import '../../../profile/presentation/pages/settings_tab.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 final dashboardIndexProvider = StateProvider<int>((ref) => 0);
 
@@ -20,6 +21,21 @@ class DashboardPage extends ConsumerWidget {
     final currentLocale = ref.watch(localeProvider);
 
     return Scaffold(
+      appBar: AppBar(
+        backgroundColor: const Color(0xFF6F4627), // Temanın premium koyu kahverengisi
+        elevation: 0,
+        toolbarHeight: 56,
+        centerTitle: true,
+        title: Text(
+          'Folio',
+          style: GoogleFonts.playfairDisplay(
+            fontSize: 26,
+            fontWeight: FontWeight.w800,
+            letterSpacing: 2.0,
+            color: const Color(0xFFFCF9F4), // Temanın kirli beyaz/krem arka plan rengi yazıda kullanıldı
+          ),
+        ),
+      ),
       body: IndexedStack(
         index: currentIndex,
         children: const [

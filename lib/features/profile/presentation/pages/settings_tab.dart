@@ -208,58 +208,7 @@ class _SettingsTabState extends ConsumerState<SettingsTab> {
             ),
             const SizedBox(height: 32),
 
-            // Language Section
-            Container(
-              padding: const EdgeInsets.all(24),
-              decoration: BoxDecoration(
-                color: const Color(0xFFF4F0E8),
-                borderRadius: BorderRadius.circular(20),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    translate(currentLocale, 'appearance_preferences'),
-                    style: const TextStyle(
-                      fontFamily: 'Serif',
-                      fontSize: 20,
-                      fontWeight: FontWeight.bold,
-                      color: Color(0xFF2C2520),
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 16),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFFFCF9F4),
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: const Color(0xFF6F4627).withValues(alpha: 0.2)),
-                    ),
-                    child: DropdownButtonHideUnderline(
-                      child: DropdownButton<String>(
-                        value: currentLocale,
-                        isExpanded: true,
-                        icon: const Icon(Icons.language_rounded, color: Color(0xFF6F4627)),
-                        dropdownColor: const Color(0xFFFCF9F4),
-                        items: const [
-                          DropdownMenuItem(value: 'tr', child: Text('Türkçe')),
-                          DropdownMenuItem(value: 'en', child: Text('English')),
-                          DropdownMenuItem(value: 'fr', child: Text('Français')),
-                          DropdownMenuItem(value: 'es', child: Text('Español')),
-                          DropdownMenuItem(value: 'it', child: Text('Italiano')),
-                        ],
-                        onChanged: (String? newLocale) {
-                          if (newLocale != null) {
-                            ref.read(localeProvider.notifier).setLocale(newLocale);
-                          }
-                        },
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(height: 24),
+
 
             // Profile Section
             Container(
